@@ -14,6 +14,11 @@ the scans are large, and would slow down every clone of the emulator.
 | [Designing Cards and Drivers for the Macintosh Family](hardware/designing-cards/README.md), Apple, 1992 | NuBus cards: addresses, declaration ROM, video drivers |
 | [AppleCD SC](hardware/applecd-sc/README.md), Sony, 1987 | The ROM of Apple's first CD-ROM drive, with notes on its code |
 
+| Software | What it is for |
+|---|---|
+| [Programmer's Guide to MultiFinder](software/multifinder/README.md), Apple, 1988 | How applications share the Mac before System 7: events, memory, background tasks |
+| [MacTCP Programmer's Guide](software/mactcp/README.md), Apple, 1993 | The driver for TCP/IP: UDP, TCP, names |
+
 Apple's technical documentation of the 128K to the Mac II is in
 [macdocs](https://github.com/fstark/maxivmac/tree/master/macdocs), in the repo of maxivmac.
 
@@ -30,7 +35,7 @@ Then search the text of all the books:
 
 ## Add a book
 
-Each book has its own folder, with everything about it:
+Each book has its own folder, in `hardware` or `software`, with everything about it:
 
 - **The scan**, as a PDF of less than 100 MB, GitHub's limit for one file.
 - **Its text**, as a `.txt` with one form feed per page, so that a line of the text leads to a page of the scan.
