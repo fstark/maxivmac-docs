@@ -3,11 +3,18 @@
 Books and manuals on the classic Macs, used to write [maxivmac](https://github.com/fstark/maxivmac). They are here because
 the scans are large, and would slow down every clone of the emulator.
 
-| Book | What it is for |
+| Hardware | What it is for |
 |---|---|
+| [M68000 Family Programmer's Reference Manual](hardware/m68000-family/README.md), Motorola, 1992 | What each instruction does, from the 68000 to the 68040, FPU and MMU included |
+| [MC68000](hardware/mc68000/README.md), Motorola, 1993 and 1983 | The CPU of the 128K to the Classic: exceptions, bus, execution times |
+| [MC68020](hardware/mc68020/README.md), Motorola, 1984 | The CPU of the Mac II: exceptions, cache, coprocessors, execution times |
+| [MC68030](hardware/mc68030/README.md), Motorola, 1990 | The CPU of the IIx, IIcx and SE/30: MMU, caches, exceptions |
+| [MC68881 and MC68882](hardware/mc68881/README.md), Motorola, 1987 | The FPU of the Mac II |
+| [W65C22](hardware/w65c22/README.md), WDC, 2010 | The VIA |
 | [Designing Cards and Drivers for the Macintosh Family](hardware/designing-cards/README.md), Apple, 1992 | NuBus cards: addresses, declaration ROM, video drivers |
+| [AppleCD SC](hardware/applecd-sc/README.md), Sony, 1987 | The ROM of Apple's first CD-ROM drive, with notes on its code |
 
-The chip manuals and Apple's technical documentation are still in
+Apple's technical documentation of the 128K to the Mac II is in
 [macdocs](https://github.com/fstark/maxivmac/tree/master/macdocs), in the repo of maxivmac.
 
 ## Use it
